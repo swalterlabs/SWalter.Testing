@@ -19,31 +19,24 @@ Testing utilities, AutoFixture extensions, custom assertions, and AwesomeAsserti
 
 ## 📦 Packages in this Repository
 
-| Package                                  | Description                                                                              | Sources                                                                                                                                                                                                                                                                                                         |
-| :--------------------------------------- | :--------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`SWalter.Testing`](src/SWalter.Testing) | AutoFixture custom data attributes, GuardClause assertions, and DI assertion extensions. | [![MyGet](https://img.shields.io/badge/MyGet-gray?style=flat-square&logo=myget)](https://myget.org/feed/swalterlabs/package/nuget/SWalter.Testing) [![Codeberg](https://img.shields.io/badge/Codeberg-gray?style=flat-square&logo=codeberg)](https://codeberg.org/evilbaschdi/-/packages/nuget/SWalter.Testing) |
+| Package                                  | Description                                                                              | Package Link                                                                                                                                       |
+| :--------------------------------------- | :--------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`SWalter.Testing`](src/SWalter.Testing) | AutoFixture custom data attributes, GuardClause assertions, and DI assertion extensions. | [![MyGet](https://img.shields.io/badge/MyGet-gray?style=flat-square&logo=myget)](https://myget.org/feed/swalterlabs/package/nuget/SWalter.Testing) |
 
 ---
 
 ## 🚀 Package Feeds
 
-All packages (Release and Preview builds) are published to **MyGet** and **Codeberg**. You only need to configure **one** of these feeds.
+All packages (Release and Preview builds) are published to **MyGet**.
 
-| Registry     | Feed URL                                                         |
-| :----------- | :--------------------------------------------------------------- |
-| **MyGet**    | `https://www.myget.org/F/swalterlabs/api/v3/index.json`          |
-| **Codeberg** | `https://codeberg.org/api/packages/evilbaschdi/nuget/index.json` |
+| Registry  | Feed URL                                                |
+| :-------- | :------------------------------------------------------ |
+| **MyGet** | `https://www.myget.org/F/swalterlabs/api/v3/index.json` |
 
 ### Add Feed via .NET CLI
 
-Choose either MyGet or Codeberg:
-
 ```bash
-# Option A: MyGet (recommended)
 dotnet nuget add source https://www.myget.org/F/swalterlabs/api/v3/index.json -n "SWalter Labs"
-
-# Option B: Codeberg
-dotnet nuget add source https://codeberg.org/api/packages/evilbaschdi/nuget/index.json -n "EvilBaschdi Codeberg"
 ```
 
 <details>
