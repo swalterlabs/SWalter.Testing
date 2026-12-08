@@ -12,7 +12,7 @@
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="AwesomeAssertions.Analyzers" Version="9.0.8" />
     <PackageVersion Include="Microsoft.Sbom.Targets" Version="4.1.13" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
     <PackageVersion Include="Microsoft.Testing.Extensions.TrxReport" Version="2.5.3" />
     <PackageVersion Include="NCrunch.Framework" Version="5.11.0" />
@@ -28,13 +28,13 @@
     <!-- .NET 10.0 specific versions -->
     <When Condition=" '$(TargetFramework)' == 'net10.0' ">
       <ItemGroup>
-        <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+        <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
       </ItemGroup>
     </When>
     <!-- .NET 11.0 specific versions -->
     <When Condition=" '$(TargetFramework)' == 'net11.0' ">
       <ItemGroup>
-        <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+        <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
       </ItemGroup>
     </When>
   </Choose>

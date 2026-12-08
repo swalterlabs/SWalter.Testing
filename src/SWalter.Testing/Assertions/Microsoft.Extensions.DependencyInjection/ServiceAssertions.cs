@@ -2,13 +2,14 @@ using AwesomeAssertions.Execution;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace SWalter.Testing.Assertions.Microsoft.Extensions.DependencyInjection;
-#if !DEBUG
-    [System.Diagnostics.DebuggerNonUserCode]
-#endif
+
 /// <summary>
 ///     Collection of assertions to check the registered services
 /// </summary>
 /// <typeparam name="TService">The registered service to check</typeparam>
+#if !DEBUG
+    [System.Diagnostics.DebuggerNonUserCode]
+#endif
 public class ServiceAssertions<TService>
 {
     private readonly IServiceCollection _services;
